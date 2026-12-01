@@ -1,0 +1,53 @@
+.ui-card {
+  border-radius: var(--radius-lg, 12px);
+  padding: 1.5rem;
+  transition: all var(--transition, 150ms ease-out);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Variants */
+.ui-card--default {
+  background: var(--clr-surface, #12121a);
+  border: 1px solid var(--clr-border, #26262f);
+  box-shadow: var(--shadow-sm, 0 1px 2px rgba(0,0,0,0.1));
+}
+
+.ui-card--glass {
+  background: rgba(18, 18, 26, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.ui-card--glow {
+  background: var(--clr-surface, #12121a);
+  border: 1px solid transparent;
+  background-clip: padding-box;
+  position: relative;
+}
+
+.ui-card--glow::before {
+  content: '';
+  position: absolute;
+  top: 0; right: 0; bottom: 0; left: 0;
+  z-index: -1;
+  margin: -1px;
+  border-radius: inherit;
+  background: linear-gradient(135deg, rgba(139, 124, 246, 0.2), rgba(79, 216, 240, 0.2));
+  transition: background var(--transition-slow, 300ms ease-out);
+}
+
+.ui-card--glow:hover::before {
+  background: linear-gradient(135deg, var(--clr-primary, #8b7cf6), var(--clr-accent, #4fd8f0));
+}
+
+/* Modifiers */
+.ui-card--hover:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md, 0 10px 30px -10px rgba(0,0,0,0.5));
+}
+
+.ui-card--clickable {
+  cursor: pointer;
+}

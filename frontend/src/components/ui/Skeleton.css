@@ -1,0 +1,43 @@
+.ui-skeleton {
+  background: var(--clr-surface-2, #1a1a24);
+  position: relative;
+  overflow: hidden;
+}
+
+.ui-skeleton::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.05) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  animation: ui-skeleton-shimmer 1.5s infinite linear;
+  transform: translateX(-100%);
+}
+
+@keyframes ui-skeleton-shimmer {
+  100% { transform: translateX(100%); }
+}
+
+/* Variants */
+.ui-skeleton--text {
+  border-radius: 4px;
+  height: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.ui-skeleton--circle {
+  border-radius: 50%;
+}
+
+.ui-skeleton--card {
+  border-radius: var(--radius-lg, 12px);
+  height: 200px;
+}
+
+.ui-skeleton--rect {
+  border-radius: var(--radius-md, 10px);
+}
