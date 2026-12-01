@@ -148,8 +148,6 @@ activemq-data/
 *.sage.py
 
 # Environments
-.env
-.env.*
 !.env.example
 .envrc
 .venv/
@@ -235,3 +233,4 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+config.bat

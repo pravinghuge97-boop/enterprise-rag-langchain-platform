@@ -126,7 +126,7 @@ See [architecture.md](architecture.md) for full technical details.
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/YOUR_GITHUB_USERNAME/enterprise-rag-langchain-platform.git
+git clone https://github.com/pravinghuge97-boop/enterprise-rag-langchain-platform.git
 cd enterprise-rag-langchain-platform
 
 # 2. Create your environment file
@@ -152,7 +152,7 @@ docker compose up --build
 #### 1. Clone & Configure Environment
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/enterprise-rag-langchain-platform.git
+git clone https://github.com/pravinghuge97-boop/enterprise-rag-langchain-platform.git
 cd enterprise-rag-langchain-platform
 cp .env.example .env
 cp .env.example rag_flow/.env
@@ -232,8 +232,9 @@ Built and maintained by **Pravin Ghuge**.
 - **Hire Me / Custom AI Development:** Need a custom Enterprise RAG system, LangChain / AI Agent workflow, FastAPI + React full-stack product, or cloud deployment for your business? Let's work together!
 
 [![Email Pravin Ghuge](https://img.shields.io/badge/Email-pravinghuge97%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pravinghuge97@gmail.com)
+[![GitHub Profile](https://img.shields.io/badge/GitHub-pravinghuge97--boop-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pravinghuge97-boop)
 
-> **Direct Email:** [pravinghuge97@gmail.com](mailto:pravinghuge97@gmail.com) — available for **free community help**, **freelance projects**, and **AI/RAG consulting**.
+> **Direct Email:** [pravinghuge97@gmail.com](mailto:pravinghuge97@gmail.com) | **GitHub:** [@pravinghuge97-boop](https://github.com/pravinghuge97-boop) — available for **free community help**, **freelance projects**, and **AI/RAG consulting**.
 
 ---
 
