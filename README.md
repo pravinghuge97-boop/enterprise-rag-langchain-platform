@@ -126,7 +126,7 @@ See [architecture.md](architecture.md) for full technical details.
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/YOUR_GITHUB_USERNAME/enterprise-rag-langchain-platform.git
+git clone https://github.com/pravinghuge97-boop/enterprise-rag-langchain-platform.git
 cd enterprise-rag-langchain-platform
 
 # 2. Create your environment file
@@ -147,12 +147,12 @@ docker compose up --build
 
 ### Option 2: Local Development Setup
 
-**Prerequisites:** Python 3.11+, Node.js 18+, npm (and optionally [uv](https://docs.astral.sh/uv/) or [Ollama](https://ollama.com/)).
+**Prerequisites:** Python 3.11+, Node.js 22.12+, npm (and optionally [uv](https://docs.astral.sh/uv/) or [Ollama](https://ollama.com/)).
 
 #### 1. Clone & Configure Environment
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/enterprise-rag-langchain-platform.git
+git clone https://github.com/pravinghuge97-boop/enterprise-rag-langchain-platform.git
 cd enterprise-rag-langchain-platform
 cp .env.example .env
 cp .env.example rag_flow/.env
@@ -213,6 +213,15 @@ Copy `.env.example` to `.env` and fill in what you need:
 
 *\*Configure at least one cloud LLM API key **or** run local Ollama.*
 
+## Security Notice
+
+Commit `bf974a91cf1ab6d803a5de4416f5c7ab13a16a7c` contains malicious code and
+must not be checked out, built, or deployed. See [SECURITY-REVIEW.md](SECURITY-REVIEW.md)
+for findings and cleanup status. If that commit was run on a development or
+build machine, rebuild the machine from a known-clean image and rotate its
+available credentials from a separate clean device; removing the source code
+does not clean an affected machine.
+
 ---
 
 ## How to Use
@@ -232,8 +241,9 @@ Built and maintained by **Pravin Ghuge**.
 - **Hire Me / Custom AI Development:** Need a custom Enterprise RAG system, LangChain / AI Agent workflow, FastAPI + React full-stack product, or cloud deployment for your business? Let's work together!
 
 [![Email Pravin Ghuge](https://img.shields.io/badge/Email-pravinghuge97%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pravinghuge97@gmail.com)
+[![GitHub Profile](https://img.shields.io/badge/GitHub-pravinghuge97--boop-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pravinghuge97-boop)
 
-> **Direct Email:** [pravinghuge97@gmail.com](mailto:pravinghuge97@gmail.com) — available for **free community help**, **freelance projects**, and **AI/RAG consulting**.
+> **Direct Email:** [pravinghuge97@gmail.com](mailto:pravinghuge97@gmail.com) | **GitHub:** [@pravinghuge97-boop](https://github.com/pravinghuge97-boop) — available for **free community help**, **freelance projects**, and **AI/RAG consulting**.
 
 ---
 

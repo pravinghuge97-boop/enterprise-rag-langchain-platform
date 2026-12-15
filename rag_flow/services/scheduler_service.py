@@ -37,4 +37,3 @@ def stop_scheduler():
         _scheduler_task.cancel()
         _scheduler_task = None
         print("[Scheduler] Stopped")
-*** End Patch
